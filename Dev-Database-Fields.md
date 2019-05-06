@@ -1,47 +1,47 @@
-Name |Type |Note
+Name |Type |Description
 --- | --- | ---	
-ofndr_num |                   integer|
-gender |                     char(1)|
-region_id |                  smallint|
-agcy_desc |                   varchar(30)|
-supervisor_id |                char(8)|
-supervisor_name|               varchar(20)|
-agnt_id  |                     char(8)|
-agent_name |                   varchar(20)|
-ofndr_full_name |              varchar(40)|
-dob  |                         datetime| year to day|
-race  |                        varchar(30)|
-legal_stat_type    |           varchar(10)|
-legal_stat_cd  |               char(1)|
-legal_status  |                varchar(30)|
-supervision_start_date |       datetime| year to day|
-ofndr_location |               varchar(30)
-address_start_date |           datetime| year to day
-address|                       varchar(40)
-unit |                         varchar(15)
-city  |                        varchar(30)
-st   |                         char(2)
-zip   |                        char(5)
-addr_typ_cd |                  char(1)
-addr_typ_desc |                varchar(20)
-x   |                          decimal(24,20)
-y   |                          decimal(24,20)
-score   |                      decimal(5,2)
-ofndr_phone  |                 varchar(25)
-std_of_sprvsn |                varchar(5)
-spcl_sprvsn  |                 varchar(30)
-last_office_cntc_dt  |         datetime |year to day|
-last_successful_field_cntc_dt |datetime| year to day|
-last_field_cntc_dt|            datetime| year to day|
-field_cntc_rslt  |             varchar(15)|
-ofnse_typ_desc  |              varchar(30)|
-crime_degree_cd  |             char(2)|
-ofnse_typ_cd  |                char(1)|
-ofnse_desc   |                 varchar(80)|
-ecc |                          datetime| year to day|
-active_warrant|                char(1)|
-employer |                     varchar(100)|
-stg_id |                       integer|
-stg_name  |                    varchar(30)|
-stg_typ_id |                   integer|
-stg_typ   |                    varchar(20)|	
+ofndr_num |                   integer|Unique UDC offender identifyer|
+gender |                     char(1)|Offender gender|
+region_id |                  smallint|ID of AP&P Region (1,3,4,5,6 or blank)|
+agcy_desc |                   varchar(30)|Description of AP&P Agency|
+supervisor_id |                char(8)|ID of Agent's Supervisor|
+supervisor_name|               varchar(20)|Name of Agents Supervisor|
+agnt_id  |                     char(8)|ID of offender's agent|
+agent_name |                   varchar(20)|Name of offender's agent|
+ofndr_full_name |              varchar(40)|Offender's default full name|
+dob  |                         datetime year to day|Offender's default date-of-birth (yyyy-mm-dd)|
+race  |                        varchar(30)|Offender's race - Description|
+legal_stat_type    |           varchar(10)|Offender's Legal Status type (PROBATION or PAROLE)|
+legal_stat_cd  |               char(1)|Code value of Offender's Legal Status|
+legal_status  |                varchar(30)|Offender's Legal Status - Description|
+supervision_start_date |       datetime year to day|Date offender started current supervision period|
+ofndr_location |               varchar(30)|Offender's current Location - Description|
+address_start_date |           datetime year to day|Date offender started this address - (yyyy-mm-dd)|
+address|                       varchar(40)|Offender's address (most likely 1st Physical)|
+unit |                         varchar(15)|Address Unit (APT, TRLR, ROOM, UNIT, BLDG . . . etc.)|
+city  |                        varchar(30)|Address City|
+st   |                         char(2)|Address State|
+zip   |                        char(5)|Address Zip Code|
+addr_typ_cd |                  char(1)|Address Type - Code|
+addr_typ_desc |                varchar(20)|Address Type - Description (1st PHYSICAL, 2nd PHYSICAL, MAILING, HISTORICAL . . . etc.)|
+x   |                          decimal(24,20)|Geocoded x Coordinate|
+y   |                          decimal(24,20)|Geocoded y Coordinate|
+score   |                      decimal(5,2)|AGRC Geocode Confidence Score|
+ofndr_phone  |                 varchar(25)|Offender's Phone Number - as Type: Area Code-Prefix-Number - e.g. CELL: 801-555-5529|
+std_of_sprvsn |                varchar(5)|Offender's Standard of Supervision (risk level) - Description (LOW, MOD, HI, INT)|
+spcl_sprvsn  |                 varchar(30)|Offender's Special Supervision - Description (may be multiple separated by comma)|
+last_office_cntc_dt  |         datetime year to day|Offender's last Office visit with Agent - (yyyy-mm-dd)|
+last_successful_field_cntc_dt |datetime year to day|Offender's last successful Field visit with agent - (yyyy-mm-dd)|
+last_field_cntc_dt|            datetime year to day|Offender's last Field contact with agent - (yyyy-mm-dd)|
+field_cntc_rslt  |             varchar(15)|Result of last field contact with offender - Description (ATTEMPTED, SUCCESSFUL)|
+ofnse_typ_cd  |                char(1)|Offense Type code - primary offense|
+ofnse_typ_desc  |              varchar(30)|Offense Type Description - primary offense|
+crime_degree_cd  |             char(2)|Offense Crime Degree code - primary offense - (FC, F1, F2, F3, S, MA, SM, MB, MC, IN)|
+ofnse_desc   |                 varchar(80)|Offense Description - primary offense|
+ecc |                          datetime year to day|Earned Compliance Credit (yyyy-mm-dd)|
+active_warrant|                char(1)|Does the offender have active warrants (Y, N)|
+employer |                     varchar(100)|Offender's Employer - String of Employer name, address, phone number|
+stg_id |                       integer|Security Threat Group (Gang) - Identifier|
+stg_name  |                    varchar(30)|Security Threat Group (Gang) Name|
+stg_typ_id |                   integer|Security Threat Group (Gang) Type Identifier|
+stg_typ   |                    varchar(20)|Security Threat Group (Gang) - Type Desciption|
