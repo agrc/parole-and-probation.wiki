@@ -5,19 +5,19 @@ gender |                     char(1)|Offender gender|
 region_id |                  smallint|ID of AP&P Region (1,3,4,5,6 or blank)|
 agcy_desc |                   varchar(30)|Description of AP&P Agency|
 supervisor_id |                char(8)|ID of Agent's Supervisor|
-supervisor_name|               varchar(20)|Name of Agents Supervisor|
+supervisor_name|               varchar(35)|Name of Agents Supervisor|
 agnt_id  |                     char(8)|ID of offender's agent|
 agent_name |                   varchar(35)|Name of offender's agent|
-ofndr_full_name |              varchar(40)|Offender's default full name|
+ofndr_full_name |              varchar(60)|Offender's default full name|
 dob  |                         datetime year to day|Offender's default date-of-birth (yyyy-mm-dd)|
 race  |                        varchar(30)|Offender's race - Description|
 legal_stat_type    |           varchar(10)|Offender's Legal Status type (PROBATION or PAROLE)|
 legal_stat_cd  |               char(1)|Code value of Offender's Legal Status|
 legal_status  |                varchar(30)|Offender's Legal Status - Description|
 supervision_start_date |       datetime year to day|Date offender started current supervision period|
-ofndr_location |               varchar(30)|Offender's current Location - Description|
+ofndr_location |               varchar(40)|Offender's current Location - Description|
 address_start_date |           datetime year to day|Date offender started this address - (yyyy-mm-dd)|
-address|                       varchar(40)|Offender's address (most likely 1st Physical)|
+address|                       varchar(50)|Offender's address (most likely 1st Physical)|
 unit |                         varchar(15)|Address Unit (APT, TRLR, ROOM, UNIT, BLDG . . . etc.)|
 city  |                        varchar(30)|Address City|
 st   |                         char(2)|Address State|
@@ -33,7 +33,7 @@ spcl_sprvsn  |                 varchar(30)|Offender's Special Supervision - Desc
 last_office_cntc_dt  |         datetime year to day|Offender's last Office visit with Agent - (yyyy-mm-dd)|
 last_successful_field_cntc_dt |datetime year to day|Offender's last successful Field visit with agent - (yyyy-mm-dd)|
 last_field_cntc_dt|            datetime year to day|Offender's last Field contact with agent - (yyyy-mm-dd)|
-field_cntc_rslt  |             varchar(15)|Result of last field contact with offender - Description (ATTEMPTED, SUCCESSFUL)|
+field_cntc_rslt  |             varchar(20)|Result of last field contact with offender - Description (ATTEMPTED, SUCCESSFUL)|
 ofnse_typ_cd  |                char(1)|Offense Type code - primary offense|
 ofnse_typ_desc  |              varchar(30)|Offense Type Description - primary offense|
 crime_degree_cd  |             char(2)|Offense Crime Degree code - primary offense - (FC, F1, F2, F3, S, MA, SM, MB, MC, IN)|
