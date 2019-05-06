@@ -7,7 +7,7 @@ agcy_desc |                   varchar(30)|Description of AP&P Agency|
 supervisor_id |                char(8)|ID of Agent's Supervisor|
 supervisor_name|               varchar(20)|Name of Agents Supervisor|
 agnt_id  |                     char(8)|ID of offender's agent|
-agent_name |                   varchar(20)|Name of offender's agent|
+agent_name |                   varchar(35)|Name of offender's agent|
 ofndr_full_name |              varchar(40)|Offender's default full name|
 dob  |                         datetime year to day|Offender's default date-of-birth (yyyy-mm-dd)|
 race  |                        varchar(30)|Offender's race - Description|
