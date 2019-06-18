@@ -24,10 +24,10 @@ J|	JAIL AT PRISON|	N|	J|	99|	Y|
 ### Standard of Supervision
 std_of_sprvsn|	
 --- | 
-Low|
-Moderate|
-High|
-Intensive|
+LOW|
+MOD|
+HI|
+INT|
 
 ### Special Supervision
 spcl_sprvsn_id|	title|	desc|	strt_dt|	end_dt|	prty|	sp_sprvsn_alert_flg
