@@ -1,14 +1,8 @@
 ### Legal Status
-lgl_stat_cd|	lgl_stat_desc|	need_spr_agnt_flg|	lgl_stat_displaycd|	hrchy|	vld_flg
+legal_stat_cd|	legal_status|	need_spr_agnt_flg|	legal_stat_cd|	hrchy|	vld_flg
 --- | --- | --- | --- | --- | --- 
-~~D~~|	~~DIAGNOSTIC~~|	~~N~~|	~~D~~|	~~4~~|	~~N~~|
 O|	PRE-CONVICT DIVERSN|	Y|	O|	12|	N|
 C|	COLLECTION ONLY|	Y|	C|	15|	N|
-~~H~~|	~~PSRB~~|	~~N~~|	~~H~~|	~~16~~|	~~N~~|
-~~Z~~|	~~NONE~~|	~~N~~|	~~Z~~|	~~18~~|	~~N~~|
-~~I~~|	~~INMATE~~|	~~N~~|	|	~~1~~|	~~Y~~|
-~~Y~~|	~~COMPACT IN INMATE~~|	~~N~~|	~~Y~~|	~~2~~|	~~Y~~|
-~~V~~|	~~PAROLE VIOLATION~~|	~~N~~|	~~V~~|	~~3~~|	~~Y~~|
 P|	PAROLE|	Y|	P|	5|	Y|
 X|	COMPACT IN PAROLE|	Y|	X|	6|	Y|
 F|	FELONY PROBATION|	Y|	F|	7|	Y|
@@ -16,10 +10,6 @@ W|	COMPACT IN PROBATION|	Y|	W|	8|	Y|
 A|	CLASS A PROBATION|	Y|	A|	9|	Y|
 M|	CLASS B/C PROBATION|	Y|	M|	10|	Y|
 N|	PLEA IN ABEYANCE|	Y|	N|	11|	Y|
-~~B~~|	~~APPEALED~~|	~~N~~|	~~B~~|	~~13~~|	~~Y~~|
-~~U~~|	~~UNSENTENCED~~|	~~N~~|	~~U~~|	~~14~~|	~~Y~~|
-~~T~~|	~~DISCHARGED~~|	~~N~~|	~~T~~|	~~17~~|	~~Y~~|
-~~J~~|	~~JAIL AT PRISON~~|	~~N~~|	~~J~~|	~~99~~|	~~Y~~|
 
 ### Standard of Supervision
 std_of_sprvsn|	
