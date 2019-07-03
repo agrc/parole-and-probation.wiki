@@ -12,12 +12,13 @@ M|	CLASS B/C PROBATION|	Y|	M|	10|	Y|
 N|	PLEA IN ABEYANCE|	Y|	N|	11|	Y|
 
 ### Standard of Supervision
-std_of_sprvsn|	
---- | 
-LOW|
-MOD|
-HI|
-INT|
+std_of_sprvsn|	Successful Visit (may change)
+--- | ---
+LOW| once every 180 days
+MOD| once every 90 days
+HI| once every 60 days
+INT| once every 30 days
+NO STD | 
 
 ### Special Supervision
 spcl_sprvsn_id|	title|	desc|	strt_dt|	end_dt|	prty|	sp_sprvsn_alert_flg
