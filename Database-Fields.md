@@ -40,7 +40,6 @@ crime_degree_cd  |             char(2)|Offense Crime Degree code - primary offen
 ofnse_desc   |                 varchar(80)|Offense Description - primary offense|
 ecc |                          datetime year to day|Earned Compliance Credit (yyyy-mm-dd)|
 [active_warrant](https://github.com/agrc/parole-and-probation/wiki/Lookup-Data#active-warrant)| char(1)|Does the offender have active warrants (Y, N)|
-employer |                     varchar(100)|Offender's Employer - String of Employer name, address, phone number|
 [stg_id](https://github.com/agrc/parole-and-probation/wiki/Lookup-Data#stg) | integer|Security Threat Group (Gang) - Identifier|
 stg_name  |                    varchar(30)|Security Threat Group (Gang) Name|
 [stg_typ_id](https://github.com/agrc/parole-and-probation/wiki/Lookup-Data#stg-type) | integer|Security Threat Group (Gang) Type Identifier|
@@ -48,3 +47,8 @@ stg_typ   |                    varchar(20)|Security Threat Group (Gang) - Type D
 agnt_emp_id | integer | Agent's employee I.D. number|
 last_atmptd_field_cntc_days | integer | Days since Offender's last Attempted Field visit with agent|
 compliance_flag | boolean (t/f) | Standard of Supervision and Field Contact Compliance (t = compliant)|
+ofndr_alerts | varchar (500) | Current offender alerts concatenated as one csv string|
+ofndr_cautions | varchar (3500) | Current offender cautions concatenated as one csv string|
+emp_name | varchar (30) | Offender's employee name|
+emp_address | varchar (60) | Offender's employer address (addr, city zip st)|
+emp_phone | char (12) | Offender's employer phone (999-999-9999)|
