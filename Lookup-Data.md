@@ -23,9 +23,8 @@ NO STD |
 ### Special Supervision
 spcl_sprvsn_id|	title|	desc|prty|sp_sprvsn_alert_flg
 --- | --- | --- | --- | --- 
-
-1|	DORA|	DRUG OFFENDER REFORM ACT| 700|	Y|
-2|	SO|	SEX OFFENDER|	600|	Y|
+1| DORA| DRUG OFFENDER REFORM ACT| 700|	Y|
+2| SO|	SEX OFFENDER|	600| Y|
 3|	FUG|	FUGITIVE| 200|	N|
 4|	INCAR|	INCARCERATED|	300|	N|
 5|	RESID|	RESIDENTIAL TREATMENT|	500|	N|
